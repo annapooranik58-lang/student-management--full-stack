@@ -1,0 +1,13 @@
+CREATE DATABASE IF NOT EXISTS student_management_week4;
+USE student_management_week4;
+
+CREATE TABLE IF NOT EXISTS students (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(100) NOT NULL,
+  register_no VARCHAR(40) NOT NULL UNIQUE,
+  email VARCHAR(120) NOT NULL,
+  department VARCHAR(80) NOT NULL,
+  course VARCHAR(100) NOT NULL,
+  year TINYINT NOT NULL,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
